@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-bhyve
 - **Description:** bhyve component
-- **Implementation:** Rust crate — 2 source file(s), ~84 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~630 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** Implement bhyve hypervisor model (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
