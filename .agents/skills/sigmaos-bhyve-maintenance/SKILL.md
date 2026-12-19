@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bhyve-maintenance
-description: Maintain SigmaOS-bhyve (system): bhyve component
+description: "Maintain SigmaOS-bhyve (system): bhyve component"
 ---
 
 # SigmaOS-bhyve Maintenance & Parity Skill
