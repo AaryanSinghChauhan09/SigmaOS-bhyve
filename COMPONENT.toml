@@ -7,7 +7,7 @@ description = "bhyve multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-bhyve"]
 depends_on = []
 
 [maturity]
