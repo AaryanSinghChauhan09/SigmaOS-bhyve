@@ -3,7 +3,7 @@ name = "SigmaOS-bhyve"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "bhyve component"
+description = "bhyve multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]

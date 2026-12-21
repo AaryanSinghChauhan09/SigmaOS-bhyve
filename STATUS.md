@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** bhyve component
+- **Description:** bhyve multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bhyve` · Version `0.1.0` · Kind `virtualization` · Category `Virtualization`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
