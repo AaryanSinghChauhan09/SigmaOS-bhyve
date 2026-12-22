@@ -4,7 +4,7 @@ bhyve component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-bhyve`
 - **Maturity:** Implemented
 - **Language:** rust
 
